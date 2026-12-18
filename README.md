@@ -8,7 +8,7 @@ A tiny 100% vibe-coded Python script that sends one empty GC9144 message on your
 
 **This will permanently ban you from playing CS2 on VAC-secured servers. Use a disposable account.**
 
-CS2 bans have never been proven to follow players to different accounts. However, use caution, no guarantees.
+Absolutely no guarantees regarding the ban transferring or not transferring to affiliated accounts. Never happened in my testing, though.
 
 You'll need Python 3.11+ and [uv](https://docs.astral.sh/uv/) (or plain pip). Keep CS2 closed, then run
 
