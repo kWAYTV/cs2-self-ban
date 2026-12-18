@@ -1,0 +1,9 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+gc9144-*.json
+.env
+.env.*
+.DS_Store
+Thumbs.db
