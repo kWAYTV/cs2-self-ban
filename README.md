@@ -1,14 +1,13 @@
-![Steam profile showing 0 hours on record and 1 game ban](assets/header.png)
+# cs2-self-ban
 
-# Counter-Strike 2 self-ban
+Permanently ban your own Steam account from Counter-Strike 2.
 
-I don't know why anyone would ever want this, but here you go.
+`cs2-self-ban` signs in to your Steam account, connects to the CS2 Game Coordinator and sends one empty GC9144 message. About 30 minutes later the account gets a permanent CS2 game ban.
 
-A tiny 100% vibe-coded Python script that sends one empty GC9144 message on your own Steam account. For some reason, this will get your account permanently banned from CS2 after about 30 minutes.
+> [!WARNING]
+> **This is irreversible.** The account is permanently banned from CS2 on VAC-secured servers and its CS2 items are locked. Use a disposable account you own and can afford to lose. There is no guarantee either way about whether the ban carries over to linked accounts.
 
-**This will permanently ban you from playing CS2 on VAC-secured servers. This will also lock your CS2 items. Use a disposable account.**
-
-Absolutely no guarantees regarding the ban transferring or not transferring to affiliated accounts. Never happened in my testing, though.
+## Usage
 
 You'll need Python 3.11+ and [uv](https://docs.astral.sh/uv/) (or plain pip). Keep CS2 closed, then run
 
