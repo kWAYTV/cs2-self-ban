@@ -6,7 +6,7 @@ I don't know why anyone would ever want this, but here you go.
 
 A tiny 100% vibe-coded Python script that sends one empty GC9144 message on your own Steam account. For some reason, this will get your account permanently banned from CS2 after about 30 minutes.
 
-**This will permanently ban you from playing CS2 on VAC-secured servers. Use a disposable account.**
+**This will permanently ban you from playing CS2 on VAC-secured servers. This will also lock your CS2 items. Use a disposable account.**
 
 Absolutely no guarantees regarding the ban transferring or not transferring to affiliated accounts. Never happened in my testing, though.
 
