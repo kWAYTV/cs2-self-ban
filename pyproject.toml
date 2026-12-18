@@ -1,0 +1,43 @@
+[project]
+name = "cs2-self-ban"
+version = "2.0.0"
+description = "Send one empty CS2 GC9144 message on your own Steam account."
+readme = "README.md"
+license = "WTFPL"
+requires-python = ">=3.11"
+dependencies = [
+    "steamio>=1.1.3",
+    "aiohttp<3.14",
+]
+
+[project.scripts]
+cs2-self-ban = "cs2_self_ban.cli:run"
+
+[dependency-groups]
+dev = [
+    "pytest>=8",
+    "ruff>=0.8",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/cs2_self_ban"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "--import-mode=importlib"
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B", "SIM"]
+
+[tool.uv]
+# steamio pins a betterproto pre-release; naming it explicitly lets uv accept it.
+prerelease = "if-necessary-or-explicit"
+constraint-dependencies = ["betterproto==2.0.0b6"]

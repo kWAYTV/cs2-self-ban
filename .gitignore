@@ -7,3 +7,5 @@ gc9144-*.json
 .env.*
 .DS_Store
 Thumbs.db
+.pytest_cache/
+.ruff_cache/
